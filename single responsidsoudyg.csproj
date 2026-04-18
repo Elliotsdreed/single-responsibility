@@ -5,7 +5,7 @@
     <RootNamespace>single_responsidsoudyg</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="MailKit" Version="2.4.0.1"/>
-    <PackageReference Include="MimeKit" Version="2.4.0.1"/>
+    <PackageReference Include="MailKit" Version="4.16.0"/>
+    <PackageReference Include="MimeKit" Version="4.16.0"/>
   </ItemGroup>
 </Project>
